@@ -1,0 +1,76 @@
+  /* Full page with background image */
+.add-food-page {
+  min-height: 100vh;
+  background: url("../../assets/addfood.jpg")
+    no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card box */
+.add-food-card {
+  width: 100%;
+  max-width: 500px;
+  background: red;
+  backdrop-filter: blur(8px);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Upload image box */
+.upload-box {
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+}
+.upload-preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px dashed #ddd;
+  padding: 6px;
+  background: #fafafa;
+  transition: transform 0.2s ease-in-out;
+}
+.upload-box:hover .upload-preview {
+  transform: scale(1.05);
+}
+
+/* Inputs */
+.custom-input {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+.custom-input:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 6px rgba(0, 123, 255, 0.4);
+}
+
+/* Button */
+button[type="submit"] {
+  padding: 0.8rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+button[type="submit"]:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .add-food-card {
+    padding: 1.5rem;
+  }
+  .upload-preview {
+    width: 100px;
+    height: 100px;
+  }
+}

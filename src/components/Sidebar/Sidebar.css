@@ -1,0 +1,38 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background: linear-gradient(180deg, hsl(210, 88%, 80%), white);
+  transition: all 0.3s ease-in-out;
+  z-index: 1000;
+  color: white;
+}
+    
+.sidebar.show {
+  left: 0;
+}
+
+.sidebar-heading {
+  padding: 15px;
+  background: lab(74.5% -3.71 -31.16);
+}
+
+.sidebar .list-group-item {
+  background: transparent;
+  color: black;
+  font-weight: 500;
+  border: none;
+  padding: 15px 20px;
+  transition: background 0.2s;
+}
+
+.sidebar .list-group-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar .list-group-item.active {
+  background: rgba(255, 255, 255, 0.3);
+  color: hsl(0, 66%, 56%);
+}

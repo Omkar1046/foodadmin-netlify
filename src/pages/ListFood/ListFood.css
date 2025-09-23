@@ -1,3 +1,105 @@
-.table td {
-    vertical-align: middle;
+
+.list-food-page {
+  font-family: "Poppins", sans-serif;
+  background-image: url(../../assets/deliver3.jpeg);
+}
+
+/* Card */
+.food-card {
+  border-radius: 12px;
+  padding: 2rem;
+  border: none;
+  background: white;
+}
+
+/* Table */
+.food-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.food-card thead {
+  background: #f8f9fa;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.food-card thead th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  padding: 1rem;
+}
+
+.food-card tbody td {
+  padding: 0.8rem;
+  vertical-align: middle;
+}
+
+/* Food image */
+.food-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Delete icon */
+.delete-icon {
+  color: #dc3545;
+  cursor: pointer;
+  transition: transform 0.2s, color 0.2s;
+}
+.delete-icon:hover {
+  transform: scale(1.2);
+  color: #a71d2a;
+}
+
+/* Empty state */
+.food-card tbody tr td[colspan="5"] {
+  font-size: 1rem;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .food-card table,
+  .food-card thead,
+  .food-card tbody,
+  .food-card th,
+  .food-card td,
+  .food-card tr {
+    display: block;
+    width: 100%;
+  }
+
+  .food-card thead {
+    display: none;
+  }
+
+  .food-card tbody tr {
+    margin-bottom: 1rem;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 1rem;
+    background: #fff;
+  }
+
+  .food-card tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    font-size: 0.9rem;
+  }
+
+  .food-card tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #555;
+  }
+
+  .food-img {
+    width: 64px;
+    height: 64px;
+  }
 }
